@@ -37,7 +37,12 @@
 <p align="center">
   <p align="center">
   <a href="https://www.facebook.com/sajid.foysal.2025" target="_blank">
-    <img src="https://skillicons.dev/icons?i=facebook" height="50" alt="Facebook"/>
+    <img 
+      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" 
+      alt="Facebook" 
+      height="50" 
+      width="50" 
+    />
   </a>
 </p>
 </p>
