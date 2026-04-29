@@ -1,49 +1,91 @@
-<h3 align="left">Languages and Tools:</h3>
+<h1 align="center">Hi 👋, I'm Md Sajid Foysal</h1>
 
-<p align="left" style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+<h3 align="center">
+  Full-Stack Engineer • Python Developer • React Enthusiast • Unity Learner
+</h3>
 
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-</a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sajid-foysal-2024&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
-<a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-</a>
+<p align="center">
+  <a href="https://github.com/sajid-foysal-2024">
+    <img src="https://img.shields.io/github/followers/sajid-foysal-2024?label=Followers&style=social" alt="GitHub Followers" />
+  </a>
+</p>
 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-</a>
+---
 
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
-<img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/>
-</a>
+## 🚀 About Me
 
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-</a>
+<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-</a>
+- 🔭 Currently building **OS Agency**
+- 🌱 Exploring **C#, Unity & Game Development**
+- 💡 Passionate about **Full-Stack Development & Creative Technologies**
+- 👯 Open to collaborating on **Web Applications & Software Projects**
+- 💬 Ask me about **Python, React, Django, JavaScript & C#**
+- 🎮 Gamer & aspiring **Game Developer**
+- ⚡ Always learning, building, and improving
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-</a>
+<br>
 
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-</a>
+---
 
-<a href="https://www.python.org" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-</a>
+## 🌐 Connect With Me
 
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-</a>
+<p align="center">
+  <p align="center">
+  <a href="https://www.facebook.com/sajid.foysal.2025" target="_blank">
+    <img src="https://skillicons.dev/icons?i=facebook" height="50" alt="Facebook"/>
+  </a>
+</p>
+</p>
 
-<a href="https://unity.com/" target="_blank" rel="noreferrer">
-<img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/>
-</a>
+---
 
+## 🛠️ Languages & Tools
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cs,html,css,js,python,react,django,mysql,sqlite,docker,unity,photoshop,postman" />
+
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sajid-foysal-2024&show_icons=true&theme=tokyonight&hide_border=true" />
+  
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=sajid-foysal-2024&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs?username=sajid-foysal-2024&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🎯 Current Focus
+
+```txt
+Building modern web applications
+Learning game development with Unity
+Growing OS Agency
+Improving problem-solving skills
+Creating impactful digital experiences
+```
+
+---
+
+## ✨ Philosophy
+
+> “Code with purpose, build with passion, and never stop learning.”
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer"/>
 </p>
